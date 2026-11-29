@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "Dawn Ontop!",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -64,6 +64,7 @@ export const botConfig = {
       { question: "What is your name?", required: true },
       { question: "How old are you?", required: true },
       { question: "Why do you want to join?", required: true },
+      { question: "Where are you from?", required: true },
     ],
 
     // Embed colors by application status.
