@@ -1,4 +1,3 @@
-// constants.js
 
 export const DEFAULT_ECONOMY_DATA = {
     wallet: 0,
@@ -29,22 +28,38 @@ export const DEFAULT_GUILD_CONFIG = {
     modRole: null,
     adminRole: null,
     welcomeChannel: null,
+
+    autoPunish: {
+        enabled: false,
+        channelId: null,
+        action: 'ban',
+    },
+
     autoRole: null,
+
     logging: {
         enabled: false,
-        channels: { audit: null, applications: null, reports: null },
-        ignore: { users: [], channels: [] },
+        channels: {
+            audit: null,
+            applications: null,
+            reports: null
+        },
+        ignore: {
+            users: [],
+            channels: []
+        },
         enabledEvents: {},
     },
+
     verification: {
         enabled: false
     }
 };
 
 export const INTERACTION_TIMEOUTS = {
-    EXPIRE: 15 * 60 * 1000,  
-    DEFER_TIMEOUT: 3000,      
-    REPLY_TIMEOUT: 3000       
+    EXPIRE: 15 * 60 * 1000,
+    DEFER_TIMEOUT: 3000,
+    REPLY_TIMEOUT: 3000
 };
 
 export const STORAGE_LIMITS = {
